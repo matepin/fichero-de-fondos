@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-02T21:31+00:00",
+  "fecha": "2026-12-03T19:32+00:00",
   "fuente": "ArgentinaDatos (datos de CAFCI/CNV)",
-  "actualizacion_fuente": "2026-12-01T23:23:50.000Z",
-  "clases": 4851,
-  "con_datos": 4851,
-  "con_datos_recientes": 3957,
-  "historial_filas_nuevas": 0,
+  "actualizacion_fuente": "2026-12-02T23:48:09.000Z",
+  "clases": 4854,
+  "con_datos": 4854,
+  "con_datos_recientes": 3960,
+  "historial_filas_nuevas": 3886,
   "segundos": 2
 }
